@@ -1,0 +1,67 @@
+company_id,company_name,job_id,candidate_id,stage,event_date
+C1,Altrodav Technologies,J101,CAND001,Job Posted,2026-06-01
+C1,Altrodav Technologies,J101,CAND001,Job Viewed,2026-06-01
+C1,Altrodav Technologies,J101,CAND001,Applied,2026-06-02
+C1,Altrodav Technologies,J101,CAND001,Shortlisted,2026-06-04
+C1,Altrodav Technologies,J101,CAND001,Interviewed,2026-06-07
+C1,Altrodav Technologies,J101,CAND001,Hired,2026-06-10
+C1,Altrodav Technologies,J101,CAND002,Job Viewed,2026-06-01
+C1,Altrodav Technologies,J101,CAND002,Applied,2026-06-02
+C1,Altrodav Technologies,J101,CAND002,Shortlisted,2026-06-04
+C1,Altrodav Technologies,J101,CAND003,Job Viewed,2026-06-01
+C1,Altrodav Technologies,J101,CAND003,Applied,2026-06-03
+C1,Altrodav Technologies,J101,CAND004,Job Viewed,2026-06-02
+C1,Altrodav Technologies,J102,CAND010,Job Posted,2026-06-05
+C1,Altrodav Technologies,J102,CAND010,Job Viewed,2026-06-05
+C1,Altrodav Technologies,J102,CAND010,Applied,2026-06-06
+C1,Altrodav Technologies,J102,CAND010,Shortlisted,2026-06-08
+C1,Altrodav Technologies,J102,CAND011,Job Viewed,2026-06-05
+C1,Altrodav Technologies,J102,CAND011,Applied,2026-06-07
+C1,Altrodav Technologies,J102,CAND012,Job Viewed,2026-06-06
+C1,Altrodav Technologies,J102,CAND013,Job Viewed,2026-06-06
+C1,Altrodav Technologies,J102,CAND013,Applied,2026-06-08
+C1,Altrodav Technologies,J102,CAND013,Shortlisted,2026-06-10
+C1,Altrodav Technologies,J102,CAND013,Interviewed,2026-06-13
+C1,Altrodav Technologies,J102,CAND013,Hired,2026-06-16
+C2,Bright Analytics,J201,CAND005,Job Posted,2026-06-01
+C2,Bright Analytics,J201,CAND005,Job Viewed,2026-06-01
+C2,Bright Analytics,J201,CAND005,Applied,2026-06-02
+C2,Bright Analytics,J201,CAND006,Job Viewed,2026-06-01
+C2,Bright Analytics,J201,CAND006,Applied,2026-06-02
+C2,Bright Analytics,J201,CAND006,Shortlisted,2026-06-05
+C2,Bright Analytics,J201,CAND006,Interviewed,2026-06-08
+C2,Bright Analytics,J201,CAND007,Job Viewed,2026-06-03
+C2,Bright Analytics,J201,CAND008,Job Viewed,2026-06-04
+C2,Bright Analytics,J202,CAND009,Job Posted,2026-06-05
+C2,Bright Analytics,J202,CAND009,Job Viewed,2026-06-05
+C2,Bright Analytics,J202,CAND014,Job Viewed,2026-06-06
+C2,Bright Analytics,J202,CAND014,Applied,2026-06-07
+C2,Bright Analytics,J202,CAND015,Job Viewed,2026-06-06
+C2,Bright Analytics,J202,CAND015,Applied,2026-06-08
+C2,Bright Analytics,J202,CAND015,Shortlisted,2026-06-11
+C2,Bright Analytics,J202,CAND016,Job Viewed,2026-06-07
+C2,Bright Analytics,J202,CAND016,Applied,2026-06-09
+C2,Bright Analytics,J202,CAND016,Shortlisted,2026-06-12
+C2,Bright Analytics,J202,CAND016,Interviewed,2026-06-15
+C2,Bright Analytics,J202,CAND016,Hired,2026-06-19
+C3,Vertex Data Labs,J301,CAND017,Job Posted,2026-06-02
+C3,Vertex Data Labs,J301,CAND017,Job Viewed,2026-06-02
+C3,Vertex Data Labs,J301,CAND017,Applied,2026-06-03
+C3,Vertex Data Labs,J301,CAND017,Shortlisted,2026-06-05
+C3,Vertex Data Labs,J301,CAND017,Interviewed,2026-06-08
+C3,Vertex Data Labs,J301,CAND018,Job Viewed,2026-06-02
+C3,Vertex Data Labs,J301,CAND018,Applied,2026-06-04
+C3,Vertex Data Labs,J301,CAND019,Job Viewed,2026-06-03
+C3,Vertex Data Labs,J301,CAND020,Job Viewed,2026-06-03
+C3,Vertex Data Labs,J301,CAND020,Applied,2026-06-05
+C3,Vertex Data Labs,J301,CAND020,Shortlisted,2026-06-07
+C3,Vertex Data Labs,J301,CAND021,Job Viewed,2026-06-04
+C3,Vertex Data Labs,J302,CAND022,Job Posted,2026-06-10
+C3,Vertex Data Labs,J302,CAND022,Job Viewed,2026-06-10
+C3,Vertex Data Labs,J302,CAND022,Applied,2026-06-11
+C3,Vertex Data Labs,J302,CAND022,Shortlisted,2026-06-13
+C3,Vertex Data Labs,J302,CAND022,Interviewed,2026-06-16
+C3,Vertex Data Labs,J302,CAND022,Hired,2026-06-20
+C3,Vertex Data Labs,J302,CAND023,Job Viewed,2026-06-10
+C3,Vertex Data Labs,J302,CAND023,Applied,2026-06-12
+C3,Vertex Data Labs,J302,CAND024,Job Viewed,2026-06-11
